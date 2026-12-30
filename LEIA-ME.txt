@@ -1,0 +1,5 @@
+Site novo da 3Ventos Info (azul e preto, otimizado para celular, com vídeo de 3min32s incluído).
+
+Para publicar: suba o arquivo index.html para a hospedagem do 3ventos.xyz, substituindo o atual. O vídeo já vai embutido no arquivo, não precisa subir nada separado.
+
+Contatos no site: WhatsApp (13) 97826-7986 e e-mail/Pix 3ventosinfo@gmail.com.
